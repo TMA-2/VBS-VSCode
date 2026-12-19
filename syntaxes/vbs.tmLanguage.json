@@ -113,6 +113,17 @@
 			},
 			"match": "\\b(?i:((?:public|private)\\s+const|public|private|dim|const)\\s+\\b(\\[?[a-zA-Z]\\w*\\]?\\b(?:\\s*,\\s*\\b\\[?[a-zA-Z]\\w*\\]?\\b)*))"
 		},
+    {
+			"captures": {
+				"1": {
+          "name": "variable.other.readwrite.vbs"
+				},
+				"2": {
+          "name": "keyword.operator.assignment.vbs"
+				}
+	    },
+	    "match": "^(?i:\\s*(set)?\\s*)((\\[)[a-zA-Z0-9][\\w -]+(\\])|[a-zA-Z]\\w+)(\\s*(?==))"
+		},
 		{
 			"match": "(?i:\\s*\\b(Empty|False|Nothing|Null|True)\\b)",
 			"name": "constant.language.vbs"
